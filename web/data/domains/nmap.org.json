@@ -1,6 +1,6 @@
 {
   "domain": "nmap.org",
-  "queried_at": "2026-12-11T17:17:26.377206+00:00",
+  "queried_at": "2026-12-12T16:11:32.053012+00:00",
   "cached": false,
   "resolved_ip": "50.116.1.184",
   "all_resolved": [
@@ -54,5 +54,5 @@
   },
   "display_name": "fmfalgun",
   "display_loc": "Chennai, India",
-  "last_refreshed": "2026-12-11T17:17:27Z"
+  "last_refreshed": "2026-12-12T16:11:32Z"
 }
